@@ -1,12 +1,12 @@
 {
-  "Author": "your name here",
-  "Name": "Sample Plugin",
-  "Punchline": "A short one-liner that shows up in /xlplugins.",
-  "Description": "A description that shows up in /xlplugins. List any major slash-command(s).",
+  "Author": "ThePurplePigeon",
+  "Name": "Board-B-Gone",
+  "Punchline": "Auto-close strategy board share notices.",
+  "Description": "Automatically dismisses strategy board share notices. Commands: /bbgscan on|off|status|check|autoclose on|autoclose off|autoclose status",
   "ApplicableVersion": "any",
   "Tags": [
-    "sample",
-    "plugin",
-    "goats"
+    "ffxiv",
+    "utility",
+    "notices"
   ]
 }
